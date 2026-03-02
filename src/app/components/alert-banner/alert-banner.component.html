@@ -1,0 +1,14 @@
+<div *ngIf="show" class="floating-alert">
+  <div *ngIf="!prize">
+    <p>{{ message }}</p>
+    <button *ngIf="showCloseButton" class="ok-button" (click)="onClose()">OK</button>
+  </div>
+  <div *ngIf="prize">
+    <p>{{prize === 'Sigue Participando' ? 'Sigue Participando' : '¡Felicidades Ganaste!'}}</p>
+    <p *ngIf="prize !== 'Sigue Participando'" class="prize-text">Has ganado: <strong>{{ prize === 'Cuaderno' ? 'cuaderno-agenda' : prize }}</strong></p>
+    <p *ngIf="prize !== 'Sigue Participando'" class="message-text">Presenta esta captura de pantalla para retirar tu premio.</p>
+    <p class="center register-text">Una vez registrado en <a class="euron-link" href="https://www.euronpro.com" target="_blank">euronpro.com</a>
+      <br> participas en el sorteo de un Asistente Alexa.</p>
+    <button *ngIf="showCloseButton" class="ok-button" (click)="onClose()">OK</button>
+  </div>
+</div>

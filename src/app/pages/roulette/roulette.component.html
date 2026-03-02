@@ -1,0 +1,40 @@
+<div class="container">
+  <div class="full-screen">
+    <div class="half left-side">
+      <div class="left-container">
+        <div class="code-lock">
+          <p class="code">123GANA</p>
+        </div>
+        <p class="welcome-text">
+          Ahora puedes<br />
+          <span class="highlight">GANAR PREMIOS</span>
+        </p>
+        <p class="second-text displayLarge">Culmina el registro y participa en el sorteo de un Asitente Alexa. </p>
+        <img src="assets/EuronPremios.png" alt="EURON Pro Logo" class="logo-desktop displayLarge" />
+        <img (click)="backToStart()" src="assets/EuronProLogo.png" alt="EURON Pro Logo" class="logo-desktop" />
+      </div>
+    </div>
+    
+    <div class="half">
+      <div class="roulette-container {{ShowWheel ? 'roulette-bgimage' : ''}}">
+        <div class="wheel-wrapper" *ngIf="ShowWheel">
+          <!-- <canvas #canvas></canvas>  -->
+          <app-prize-wheel [prizes]="prizes" (prizeSelected)="handlePrizeSelected($event)"></app-prize-wheel>
+          <div class="black_bg"></div>
+          <img src="assets/FlechaRuleta1.png"  (click)="clickToStart()" alt="Roulette Pointer" class="center-button" />
+        </div> 
+      </div>
+      <img (click)="backToStart()" src="assets/EuronProLogo.png" alt="EURON Pro Logo" class="logo-mobile" />
+    </div>
+  </div>
+
+  <app-prize-validation *ngIf="showModal" (updateUser)="handleUserUpdate($event)" (formLoaded)="loadPrizes()"  />
+  <app-congrats-banner *ngIf="showCongrats" [alertText]="messageAlert" (close)="closeCongrats()"></app-congrats-banner>
+  <app-alert-banner
+    [show]="showAlert"
+    [showCloseButton]="true"
+    (close)="closeAlert()"
+    [prize]="user.prize"
+    [message]="messageAlert">
+  </app-alert-banner>
+</div>

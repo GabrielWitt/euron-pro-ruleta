@@ -1,0 +1,342 @@
+/* Container general */
+.container {
+  background-color: #0c0c0c;
+  color: #fff;
+  font-family: 'Quicksand';
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden; /* Oculta el contenido fuera del contenedor */
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow: auto;
+}
+
+/* Encabezado con la animación */
+.header {
+  display: flex;
+  margin: 0 auto;
+}
+
+.lock-button {
+  display: flex;
+  align-items: center;
+  width: 218px;
+  height: 71px;
+  margin-top: 45px;
+  margin-left: 39px;
+  opacity: 1;
+  background-image: url('/assets/PriceLocked.png');
+  background-size: cover;        /* ajusta la imagen para cubrir el div completo */
+  background-position: center;   /* centra la imagen */
+  background-repeat: no-repeat; 
+}
+
+.lock-text{
+    width: 100%;
+    text-align: end;
+    padding-right: 12px;
+    padding-top: 10px;
+    font-size: 11pt;
+}
+
+.logo {
+  margin-top: 60px;
+  margin-bottom: 20px;
+}
+
+.codigo {
+  color: #6ce3d4;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+.euron {
+  color: #6ce3d4;
+  font-weight: bold;
+  font-size: 32px;
+  margin-left: 10px;
+}
+
+.tagline {
+  font-size: 18pt;
+  margin-top: 5px;
+  text-align: end;
+  font-weight: 500;
+}
+
+.question {
+  font-family: 'Quicksand';
+  font-weight: 400;
+  font-size: 20pt;
+  max-width: 60vw;
+  margin: 0 auto;
+  margin-top: 25px;
+  line-height: 1.4;
+}
+
+.subtext {
+  font-family: 'Quicksand';
+  font-weight: 200;
+  color: #888;
+  font-size: 14pt;
+  margin-bottom: 10%;
+}
+
+.options {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.option {
+  background: transparent;
+  border: 1px solid #33CCA7;
+  color: #33CCA7;
+  border-radius: 14px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: background 0.3s, color 0.3s;
+  min-width: 238px;
+}
+
+.option:hover {
+  background: #33CCA7;
+  color: #0c0c0c;
+}
+
+.correct {
+  border-color: #6ce3d4;
+}
+
+.result {
+  width: 50%;
+  color: #ccc;
+  font-size: 1rem;
+  letter-spacing: 2px;
+  margin: 3% auto;
+  margin-bottom: 10px;
+  margin-top: 40px;
+}
+
+.main-btn {
+  width: 354px;
+  height: 66px;
+  opacity: 1;
+
+  background: #33CCA7;
+  color: #0c0c0c;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: background 0.3s;
+}
+
+.main-btn:hover {
+  background: #33CCA7;
+}
+  
+  .header-container{
+    display: contents;
+    flex-wrap: nowrap;
+    width: 588px;
+    padding: 1rem;
+    box-sizing: border-box;
+    flex-grow: 1;
+  }
+
+  .bienvenida {
+    font-family: 'Quicksand';
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: end;
+    margin: 0;
+    width: 588px;
+  }
+
+  .codigo-euron-label {
+    width: 700px;
+  }
+
+.options-container {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.options-container button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.options-container button:hover {
+  background-color: #0056b3;
+}
+
+.show-big {
+  display: block;
+}
+
+.show-small {
+  display: none;
+}
+
+.promo-section {
+  width: 100%;
+  height: 300px;
+  min-height: 100px;
+  position: relative;
+  display: block;
+  justify-content: center; /* centra el botón horizontalmente */
+  align-items: center;     /* centra el botón verticalmente */
+  background-image: 
+    url('/assets/EuronAlexa1.png'),
+    url('/assets/BarraSonido1.png');
+  background-position: left center, right center;
+  background-repeat: no-repeat, no-repeat;
+  background-size: contain, contain;
+}
+
+.last-section {
+  min-height: 100px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .lock-button {
+    width: 180px;
+    height: 58px;
+    margin-top: 20px;
+    margin-left: 20px;
+    background-size: contain;
+    margin: 0 auto;
+  }
+
+  .show-big {
+    display: none;
+  }
+
+  .show-small {
+    display: block;
+  }
+
+  .fix-text {
+    padding-top: 20px;
+    padding-left: 60px;
+    text-align: left;
+  }
+
+  .lock-text {
+    font-size: 11px;
+    padding-right: 8px;
+  }
+
+  .logo {
+    margin-top: 40px;
+    margin-bottom: 15px;
+  }
+
+  .codigo-euron-label {
+    width: 90%;
+    max-width: 100%;
+  }
+
+  .tagline {
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .bienvenida {
+    font-size: 24px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .header-container {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .question {
+    max-width: 400px;
+    font-size: 1.5rem;
+    margin: 20px 0 10px;
+    padding: 0 10px;
+  }
+
+  .subtext {
+    font-size: 13px;
+  }
+
+  .options {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .option {
+    font-size: 1.5rem;
+    width: 90%;
+    max-width: 280px;
+    padding: 10px;
+  }
+
+  .main-btn {
+    width: 90%;
+    max-width: 300px;
+    font-size: 1.5rem;
+    min-height: 45px;
+    margin-top: 10px;
+  }
+
+  .result {
+    font-size: 1rem;
+    width: 50%;
+    margin: 3% auto;
+  }
+
+  .promo-section {
+    width: 100%;
+    height: 300px;
+    min-height: 100px;
+    position: relative;
+    display: block;
+    justify-content: center; /* centra el botón horizontalmente */
+    align-items: center;     /* centra el botón verticalmente */
+    background-image: none;
+    background-position: left center, right center;
+    background-repeat: no-repeat, no-repeat;
+    background-size: contain, contain;
+  }
+
+  /* Encabezado con la animación */
+  .header {
+    display: block;
+    margin: 0 auto;
+  }
+
+}

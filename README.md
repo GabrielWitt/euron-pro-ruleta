@@ -1,6 +1,19 @@
-# EuronProRuleta
+# Ruleta App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.1.
+## Developer
+- Gabriel Witt
+
+## Requirements
+- Node.js 18+
+- Angular CLI (if not installed globally: `npm install -g @angular/cli`)
+
+## Installation
+1. Unzip the project folder.
+2. Inside the project directory, run:
+
+## Important Note
+- The **Marqueto form code** is located at:
+src/app/components/euron-form
 
 ## Development server
 

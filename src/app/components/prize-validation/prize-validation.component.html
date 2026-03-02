@@ -1,0 +1,34 @@
+<div class="overlay" *ngIf="isVisible">
+    <p class="center start_winning" style="margin: 0;" (click)="onFormCompleted()">Para empezar a ganar</p>
+    <!-- <p class="center register-text">REGISTRATE EN EL ESTE FORMULARIO</p> -->
+    <app-euron-form (formLoaded)="onFormCompleted()"></app-euron-form>
+    <p class="center register-text">Una vez registrado en <a class="euron-link" href="https://www.euronpro.com" target="_blank">www.euronpro.com</a>
+      <br> participas en el sorteo de una barra de sonido y dos asistentes Alexa.</p>
+    <!-- 
+      una barra de sonido y dos  parlantes con cargador.
+    <form (ngSubmit)="onSubmit()" [formGroup]="form">
+      <label class="center" for="email">Ingresa tu correo electrónico</label>
+      <input class="center"
+        type="email"
+        id="email"
+        (change)="onEmailChange($event)"
+        formControlName="email"
+        placeholder="ejemplo@correo.com"
+      />
+      <div *ngIf="form.get('email')?.invalid && form.get('email')?.touched" class="error">
+        Por favor, ingresa un correo válido.
+      </div>
+      <label class="center" for="file">Una vez registrado haz una captura e ingrésala aquí</label>
+      <input  class="center" type="file" (change)="onFileChange($event)" accept="image/*" />
+      <div *ngIf="uploadedImageUrl" class="preview">
+        <img [src]="uploadedImageUrl" alt="Preview" />
+      </div>
+
+      <div class="error" *ngIf="error">{{ error }}</div>
+
+      <button type="submit" [disabled]="loading || !uploadedImageUrl">
+        {{ loading ? 'Subiendo...' : 'Confirmar' }}
+      </button>
+    </form>
+    -->
+</div>

@@ -1,0 +1,69 @@
+<div class="landing-container">
+  
+  <div class="header-container">  
+    <div style="width: 100%;margin-top: 5%;">
+     <p class="bienvenida">Bienvenida/o <span class="bienvenida-text">al reto</span> </p>
+    </div>
+    <div style="width: 100%;">
+      <img src="assets/CodigoEuronLabel.png" alt="CÓDIGO EƎURͶ" class="codigo-euron-label" />
+    </div>
+
+    <!-- <div class="izq-container">
+      <img class="notebooks-left" src="/assets/BodyBackgroud.png" alt="Libretas EURON" />
+    </div>
+    <div class="der-container">
+    </div> -->
+  </div>
+
+  <div class="instrucciones-container">
+    <p class="juega">JUEGA, ACTIVA Y GANA</p> 
+    <div class="linea-division"></div>
+
+    <div class="contenedor">
+      <div class="izquierda">
+        <img class="notebooks-small" src="assets/notebooks.png" alt="Libretas EURON" />
+      </div>
+      <div class="derecha">
+        <p class="pasos-texto">
+          <span>1. Elige tu especialidad</span>
+          <span>2. Responde 3 preguntas</span>
+          <span>3. Inscríbete en Euron Pro.</span>
+          <span>4. Participa en el sorteo de: 1 Barra de sonido y 2 Parlantes con cargador</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="instrucciones">
+      <p class="listo_iniciar">¿Estás listo para iniciar?</p>
+      <p class="elige">Elige tu especialidad médica</p>
+    </div>
+  </div>  
+
+  <div class="carousel">
+    <span class="flecha" (click)="prev()">&lt;</span>
+
+    <div class="specialties">
+      <div style="display: contents;"
+        *ngFor="let s of displaySpecialties; let i = index; let last = last"
+      >
+        <div
+        class="specialty-box"
+        [class.selected]="s === specialties[this.currentIndex]"
+        (click)="selectSpecialtyByClick(s)"
+        style="cursor: pointer;">
+            {{ s }}
+        </div>
+        <span *ngIf="!last" class="separador">|</span>
+      </div>
+    </div>
+
+    <span class="flecha" (click)="next()">&gt;</span>
+  </div>
+
+  <div class="bottom-container">
+    <div class="bottom-text">
+      <button class="btn-iniciar" (click)="startQuiz()">Iniciar reto</button>
+      <img class="bolsa-img" src="assets/bolsa.png" alt="Bolsa EURON" />
+    </div>
+  </div>
+</div>

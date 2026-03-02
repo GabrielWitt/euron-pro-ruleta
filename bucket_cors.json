@@ -1,0 +1,15 @@
+[
+  {
+    "method": [
+      "PUT",
+      "POST"
+    ],
+    "origin": [
+      "http://localhost:4200",
+      "https://triviacodewheel.web.app"
+    ],
+    "responseHeader": [
+      "Content-Type"
+    ]
+  }
+]

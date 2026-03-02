@@ -1,0 +1,80 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #0c0c0c;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+  color: #fff;
+  font-family: 'Quicksand';
+  background-image: url('/assets/FingerPrintBg.png');
+  background-position: center;
+  background-size: cover;
+}
+
+.register-text {
+  font-weight: bold;
+  font-size: 14pt;
+  text-align: center;
+  margin: 10px auto;
+}
+
+.start_winning {
+  font-weight: bold;
+  font-size: 20pt;
+  text-align: center;
+  margin: 10px auto;
+}
+
+a.euron-link {
+  color: #33CCA7;
+  text-decoration: none;
+}
+
+a.euron-link:hover {
+  text-decoration: underline;
+}
+
+.center {
+  text-align: center;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .overlay {
+    padding: 0.5rem;
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+
+  .register-text {
+    font-weight: bold;
+    font-size: 12pt;
+    text-align: center;
+    margin: 30px auto;
+  }
+
+  .start_winning {
+    font-weight: bold;
+    font-size: 18pt;
+    text-align: center;
+    margin: 10px auto;
+  }
+
+  a.euron-link {
+    color: #33CCA7;
+    text-decoration: none;
+  }
+
+  a.euron-link:hover {
+    text-decoration: underline;
+  }
+
+  .center {
+    text-align: center;
+  }
+}

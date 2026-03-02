@@ -1,0 +1,321 @@
+.container {
+  overflow: auto;
+}
+.wheel-wrapper {
+  position: relative;
+  min-width: 400px;
+  max-width: 400px;
+  min-height: 400px;
+  margin: 40px 37px;
+}
+
+canvas {
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+}
+
+.black_bg{
+  position: absolute;
+  top: 102px;
+  left: 108px;
+  width: 190px;
+  height: 190px;
+  background-color: #000;
+  border-radius: 50%;
+}
+
+.center-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  text-align: center;
+  //background-color: rgba(128, 128, 128, 0.5);
+}
+
+.pointer {
+  position: absolute;
+  top: 53%;       /* ajusta según la posición */
+  right: 100px;    /* ajusta según la posición */
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border-top: 15px solid transparent;
+  border-bottom: 15px solid transparent;
+  border-left: 25px solid #0053F3; /* flecha apuntando a la derecha */
+}
+
+// Ruleta Component Styles
+
+.full-screen {
+  display: flex;
+  flex-direction: row;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  min-height: 100vh;  /* antes tenías height: 100vh */
+  overflow-y: auto;   /* permite scroll vertical */
+  overflow-x: hidden; /* evita scroll horizontal innecesario */
+}
+
+.half {
+  flex: 1;
+  min-width: 400px;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.roulette-bgimage {
+  background-image: url(/assets/roulette-bg.png);
+}
+
+.roulette-container {
+  min-width: 474px;
+  width: 474px;
+  height: 474px;
+  background-size: 470px;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-top: 25%;
+}
+
+.code-lock {
+  display: flex;
+  align-items: center;
+  width: 218px;
+  height: 71px;
+  margin-top: 45px;
+  margin-left: 39px;
+  opacity: 1;
+  background-image: url('/assets/PriceUnlocked.png');
+  background-size: cover;        /* ajusta la imagen para cubrir el div completo */
+  background-position: center;   /* centra la imagen */
+  background-repeat: no-repeat; 
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  color: #42e8c4;
+  font-size: 28pt;
+  margin-bottom: 1rem;
+}
+
+.lock-button {
+  display: flex;
+  align-items: center;
+  width: 218px;
+  height: 71px;
+  margin-top: 45px;
+  margin-left: 39px;
+  opacity: 1;
+  background-image: url('/assets/PriceLocked.png');
+  background-size: cover;        /* ajusta la imagen para cubrir el div completo */
+  background-position: center;   /* centra la imagen */
+  background-repeat: no-repeat; 
+}
+
+.code-lock .lock-icon {
+  background: white;
+  color: #42e8c4;
+  border-radius: 50%;
+  margin-left: 0.5rem;
+  padding: 0.3rem;
+  font-size: 0.9rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.highlight {
+  color: #42e8c4;
+  font-weight: 700;
+  font-size: 3rem;
+}
+
+.welcome-text{
+  font-size: 3rem;
+  font-family: 'Quicksand';
+}
+
+.wheel-img {
+  width: 100%;
+  height: auto;
+}
+
+.logo-mobile {
+  display: none;
+  margin-top: 2rem;
+  width: 120px;
+}
+
+.logo-desktop {
+  display: block;
+  margin-top: 2rem;
+  width: 380px;
+}
+
+.logo-desktop img {
+  width: 180px;
+}
+
+.displayLarge{
+  display: block;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .wheel-container {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 2rem 4rem;
+  }
+
+  .wheel-header {
+    text-align: left;
+    flex: 1;
+    margin-bottom: 0;
+  }
+
+  .full-screen {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    min-height: 860px;
+    overflow: hidden;
+  }
+
+  .half {
+    flex: 1; 
+    min-width: 400px; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    padding: 0; 
+    box-sizing: border-box; 
+    margin: 70px auto; 
+    max-height: 200px;     
+  }
+
+  .logo-mobile {
+    display: block;
+    margin-top: 2rem;
+    width: 250px;
+  }
+
+  .logo-desktop {
+    display: none;
+    text-align: left;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  .code-lock {
+    font-size: 28pt;
+    color: #42e8c4;
+    margin: 0 auto;
+  }
+
+  //Ruleta
+  canvas {
+    margin: 0 auto;
+    display: flex;
+  }
+
+  input {
+    display: block;
+    float: unset;
+  }
+
+  .roulette-container {
+    min-width: 340px;
+    width: 340px;
+    height: 340px;
+    background-size: 340px;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+  }
+
+  .wheel-wrapper {
+    position: relative;
+    min-width: 300px;
+    max-width: 300px;
+    min-height: 300px;
+    margin: 28px 21px;
+  }
+
+  canvas {
+    width: 290px;
+    height: 290px;
+    border-radius: 50%;
+  }
+
+  .highlight {
+    font-family: "Quicksand";
+    color: #42e8c4;
+    font-weight: 700;
+    font-size: 26pt;
+    width: 100%;
+    text-align: center;
+  }
+
+  .welcome-text{
+    font-size: 26pt;
+    font-family: "Quicksand";
+    width: 100%;
+    text-align: center;
+  }
+
+  .second-text {
+    font-size: 18pt;
+    font-family: "Quicksand";
+    width: 100%;
+    text-align: center;
+  }
+
+  .black_bg{
+    position: absolute;
+    top: 96px;
+    left: 100px;
+    width: 100px;
+    height: 100px;
+    background-color: #000;
+    border-radius: 50%;
+  }
+
+  .center-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    text-align: center;
+  }
+
+  .displayLarge{
+    display: none;
+  }
+}

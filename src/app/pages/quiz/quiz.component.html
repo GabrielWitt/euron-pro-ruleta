@@ -1,0 +1,57 @@
+<div class="container">
+  <div class="header">
+    <div class="lock-button show-small">
+      <p class="lock-text fix-text">Desbloquea tu código</p>
+    </div>
+    <div class="logo">
+      <img src="assets/CodigoEuronLabel.png" alt="CÓDIGO EƎURͶ" class="codigo-euron-label" />
+      <div class="tagline">JUEGA, ACTIVA Y GANA</div>
+    </div>
+    <div class="lock-button show-big">
+      <p class="lock-text">Desbloquea tu código</p>
+    </div>
+  </div>
+
+
+    <div *ngIf="questions.length > 0">
+        <div class="question">
+            {{ questions[currentIndex].question }}
+        </div>
+
+        <div class="subtext">
+            Seleccionar respuesta correcta
+        </div>
+
+        <div class="options">
+            <button class="option"
+            *ngFor="let option of questions[currentIndex].options"
+            (click)="selectOption(option)">
+            {{ option.text }}
+            </button>
+        </div>
+
+      <div class="{{currentIndex + 1 === questions.length && canGoNext ? 'promo-section' : 'last-section'}}">
+        <div class="result" *ngIf="canGoNext">
+            ¡EXCELENTE!
+        </div>
+
+        <button class="main-btn" *ngIf="canGoNext" (click)="nextQuestion()">
+            {{ currentIndex + 1 === questions.length ? 'AHORA INSCRÍBETE EN EURON PRO' : 'Pregunta Siguiente' }}
+        </button>
+        <div class="result" *ngIf="currentIndex + 1 === questions.length && canGoNext">
+          Completa tu registro en Euron Pro, con el código que llegará a tu correo y participa en el sorteo de: 1 barra de sonido y 2 asistentes Alexa. <!-- : 1 barra de sonido y  2 parlantes con cargador. -->
+        </div>
+
+      </div>
+    </div>
+</div>
+
+<app-alert-banner
+  [show]="showAlert"
+  [showCloseButton]="false" 
+  (close)="closeAlert()"
+  [message]="'¡Respuesta incorrecta! Intenta de nuevo.'">
+</app-alert-banner>
+
+<app-prize-validation *ngIf="showModal" (updateUser)="handleUserUpdate($event)" (formLoaded)="loadPrizes()"  />
+<app-congrats-banner *ngIf="showCongrats" [alertText]="messageAlert" (close)="closeCongrats()"></app-congrats-banner>

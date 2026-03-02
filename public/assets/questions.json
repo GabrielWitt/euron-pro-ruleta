@@ -1,0 +1,282 @@
+[
+  {
+    "Cardiología": [
+      {
+        "question": "¿Cuál es el principal síntoma de un infarto agudo al miocardio?",
+        "options": [
+          { "text": "A) Dolor en el pecho", "correct": true },
+          { "text": "B) Dolor de cabeza", "correct": false },
+          { "text": "C) Dolor en el pie", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué prueba se usa comúnmente para evaluar el ritmo cardíaco?",
+        "options": [
+          { "text": "A) Electrocardiograma", "correct": true },
+          { "text": "B) Radiografía de tórax", "correct": false },
+          { "text": "C) Colonoscopía", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué vaso sanguíneo lleva sangre desde el corazón hacia el cuerpo?",
+        "options": [
+          { "text": "A) Aorta", "correct": true },
+          { "text": "B) Vena cava", "correct": false },
+          { "text": "C) Aurícula derecha", "correct": false }
+        ]
+      }
+    ]
+  },
+  {
+    "Endocrinología": [
+      {
+        "question": "¿Qué hormona regula el azúcar en la sangre?",
+        "options": [
+          { "text": "A) Insulina", "correct": true },
+          { "text": "B) Adrenalina", "correct": false },
+          { "text": "C) Melatonina", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué glándula produce la hormona tiroidea?",
+        "options": [
+          { "text": "A) Tiroides", "correct": true },
+          { "text": "B) Páncreas", "correct": false },
+          { "text": "C) Suprarrenal", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Cuál es un síntoma común del hipotiroidismo?",
+        "options": [
+          { "text": "A) Fatiga", "correct": true },
+          { "text": "B) Temblores", "correct": false },
+          { "text": "C) Taquicardia", "correct": false }
+        ]
+      }
+    ]
+  },
+  {
+    "Gastroenterología": [
+      {
+        "question": "¿Qué órgano se inflama en la gastritis?",
+        "options": [
+          { "text": "A) Estómago", "correct": true },
+          { "text": "B) Hígado", "correct": false },
+          { "text": "C) Colon", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Cuál es un síntoma de reflujo gastroesofágico?",
+        "options": [
+          { "text": "A) Acidez", "correct": true },
+          { "text": "B) Dolor de oído", "correct": false },
+          { "text": "C) Visión borrosa", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué prueba se usa para observar el esófago y el estómago?",
+        "options": [
+          { "text": "A) Endoscopía", "correct": true },
+          { "text": "B) Electroencefalograma", "correct": false },
+          { "text": "C) Espirometría", "correct": false }
+        ]
+      }
+    ]
+  },
+  {
+    "Medicina General": [
+      {
+        "question": "¿Cuál es la temperatura corporal normal promedio?",
+        "options": [
+          { "text": "A) 37°C", "correct": true },
+          { "text": "B) 35°C", "correct": false },
+          { "text": "C) 39°C", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué vitamina se obtiene principalmente del sol?",
+        "options": [
+          { "text": "A) Vitamina D", "correct": true },
+          { "text": "B) Vitamina C", "correct": false },
+          { "text": "C) Vitamina B12", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué medida es ideal para prevenir resfriados?",
+        "options": [
+          { "text": "A) Lavado de manos", "correct": true },
+          { "text": "B) Tomar antibióticos", "correct": false },
+          { "text": "C) Dormir con luz", "correct": false }
+        ]
+      }
+    ]
+  },
+  {
+    "Ginecología": [
+      {
+        "question": "¿Con qué frecuencia se recomienda el Papanicolaou?",
+        "options": [
+          { "text": "A) Cada 3 años", "correct": true },
+          { "text": "B) Cada mes", "correct": false },
+          { "text": "C) Una vez en la vida", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué hormona es clave en el ciclo menstrual?",
+        "options": [
+          { "text": "A) Estrógeno", "correct": true },
+          { "text": "B) Insulina", "correct": false },
+          { "text": "C) Cortisol", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Cuál es un signo común del embarazo temprano?",
+        "options": [
+          { "text": "A) Ausencia de menstruación", "correct": true },
+          { "text": "B) Dolor en el oído", "correct": false },
+          { "text": "C) Aumento de visión", "correct": false }
+        ]
+      }
+    ]
+  },
+  {
+    "Neurología": [
+      {
+        "question": "¿Qué parte del sistema nervioso controla los músculos?",
+        "options": [
+          { "text": "A) Cerebro", "correct": true },
+          { "text": "B) Riñón", "correct": false },
+          { "text": "C) Pulmón", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué es una migraña?",
+        "options": [
+          { "text": "A) Dolor de cabeza intenso", "correct": true },
+          { "text": "B) Infección ocular", "correct": false },
+          { "text": "C) Dolor muscular", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Cuál es un síntoma de un ACV?",
+        "options": [
+          { "text": "A) Parálisis facial", "correct": true },
+          { "text": "B) Estornudos", "correct": false },
+          { "text": "C) Dolor abdominal", "correct": false }
+        ]
+      }
+    ]
+  },
+  {
+    "Otorrinolaringología": [
+      {
+        "question": "¿Qué parte se inflama en una otitis?",
+        "options": [
+          { "text": "A) Oído", "correct": true },
+          { "text": "B) Lengua", "correct": false },
+          { "text": "C) Pulmón", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué síntoma es típico de una faringitis?",
+        "options": [
+          { "text": "A) Dolor de garganta", "correct": true },
+          { "text": "B) Dolor en el pecho", "correct": false },
+          { "text": "C) Dolor de espalda", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué función tiene la nariz?",
+        "options": [
+          { "text": "A) Filtrar el aire", "correct": true },
+          { "text": "B) Digestión", "correct": false },
+          { "text": "C) Producción de hormonas", "correct": false }
+        ]
+      }
+    ]
+  },
+  {
+    "Pediatría": [
+      {
+        "question": "¿Cuál es una vacuna obligatoria en niños?",
+        "options": [
+          { "text": "A) Triple viral", "correct": true },
+          { "text": "B) Antirrábica", "correct": false },
+          { "text": "C) Antigripal", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué se debe monitorear en un recién nacido?",
+        "options": [
+          { "text": "A) Peso y talla", "correct": true },
+          { "text": "B) Presión ocular", "correct": false },
+          { "text": "C) Nivel de glucosa en la orina", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué vitamina se da al nacer para evitar hemorragias?",
+        "options": [
+          { "text": "A) Vitamina K", "correct": true },
+          { "text": "B) Vitamina D", "correct": false },
+          { "text": "C) Vitamina A", "correct": false }
+        ]
+      }
+    ]
+  },
+  {
+    "Traumatología": [
+      {
+        "question": "¿Qué estructura se fractura en una caída común?",
+        "options": [
+          { "text": "A) Radio", "correct": true },
+          { "text": "B) Húmero", "correct": false },
+          { "text": "C) Costilla", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué se usa para inmovilizar una fractura?",
+        "options": [
+          { "text": "A) Yeso", "correct": true },
+          { "text": "B) Vendaje simple", "correct": false },
+          { "text": "C) Tijera", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué significa esguince?",
+        "options": [
+          { "text": "A) Lesión de ligamento", "correct": true },
+          { "text": "B) Lesión de hueso", "correct": false },
+          { "text": "C) Lesión de piel", "correct": false }
+        ]
+      }
+    ]
+  },
+  {
+    "Urología": [
+      {
+        "question": "¿Qué órgano produce la orina?",
+        "options": [
+          { "text": "A) Riñón", "correct": true },
+          { "text": "B) Vejiga", "correct": false },
+          { "text": "C) Hígado", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Qué examen detecta problemas en la próstata?",
+        "options": [
+          { "text": "A) Antígeno prostático", "correct": true },
+          { "text": "B) Hemograma", "correct": false },
+          { "text": "C) Ecografía abdominal", "correct": false }
+        ]
+      },
+      {
+        "question": "¿Cuál es un síntoma de infección urinaria?",
+        "options": [
+          { "text": "A) Dolor al orinar", "correct": true },
+          { "text": "B) Dolor de cabeza", "correct": false },
+          { "text": "C) Tos", "correct": false }
+        ]
+      }
+    ]
+  }
+]
